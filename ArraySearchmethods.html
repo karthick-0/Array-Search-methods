@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Array Search Methods</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      padding: 20px;
+    }
+    h1 {
+      color: #333;
+    }
+    .result {
+      background: #fff;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    code {
+      color: #007acc;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>JavaScript Array Methods</h1>
+
+  <div class="result" id="output">
+
+  </div>
+
+  <script>
+    const arr = [1, 2, 3, 4, 5, 6, 12, 20];
+
+    const doubled = arr.map(num => num * 2);
+    const evens = arr.filter(num => num % 2 === 0);
+    const sum = arr.reduce((acc, curr) => acc + curr);
+    const firstGreaterThan10 = arr.find(num => num > 10);
+    const includesValue = arr.includes(3);
+
+    const outputDiv = document.getElementById("output");
+
+    outputDiv.innerHTML = `
+      <p><strong>Original Array:</strong> ${arr}</p>
+      <p><strong>Doubled:</strong> ${doubled}</p>
+      <p><strong>Even Numbers:</strong> ${evens}</p>
+      <p><strong>Sum:</strong> ${sum}</p>
+      <p><strong>First > 10:</strong> ${firstGreaterThan10}</p>
+      <p><strong>Includes 3:</strong> ${includesValue}</p>
+    `;
+  </script>
+
+</body>
+</html>
